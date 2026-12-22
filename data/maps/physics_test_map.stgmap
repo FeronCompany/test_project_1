@@ -1801,7 +1801,7 @@ cells 16384
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
-actors 6
+actors 4
 1 -11.5900002 3 -42.4099998 0 0 0 6 6 6 0.819999993 0.800000012 0.779999971 "Cube 1" base_geometry 2 1 dynamic 1 15 0 0.0500000007 0 0 0 0 0 0 0
 static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 collider 0 box -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 0.0694444478 0.600000024 0.5 0.100000001 1 4294967295 0
@@ -1813,8 +1813,6 @@ static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 static_mesh 0 cube 3.17403197 0 0 0 0 0 1 1 1
 static_mesh 0 cube 1.35000968 1.3383317 0 0 0 0 1 1 1
 collider 0 box -1 auto 0 64 16 0 cube 3.17403197 1.5 0 0 0 0 3 3 3 1000 0.600000024 0.5 0.100000001 1 4294967295 0
-5 -60.8986969 0 -71.6370392 0 0 0 1 1 1 0.850000024 0.850000024 0.879999995 "Actor 5" test_cpp_actor 0 0 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
-6 -40.2469788 0 -56.4726105 0 0 0 1 1 1 0.850000024 0.850000024 0.879999995 "Actor 6" test_cpp_actor 0 0 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
 7 -72.4264984 1.125 -135.703232 0 0 0 1.5 1.5 1.5 0.850000024 0.850000024 0.879999995 "Actor 7" TestActor 4 0 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
 static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 static_mesh 0 cube 3.17403197 0 0 0 0 0 1 1 1
@@ -1839,6 +1837,6 @@ surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
 surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
 surface_material "project:Stone_2" 0 0
 surface_material "project:Stone_2" 0 0
-surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "project:Material1" 0 0
 surface_material "project:Stone_2" 0 0
 probes 0

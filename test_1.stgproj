@@ -10,7 +10,7 @@ axis_mode z_up
 opened_tabs 2
 tab "main"
 tab "material:project:Material1"
-focused_tab "main"
+focused_tab "material:project:Material1"
 maps 3
 map "demo map" "maps/demo_map.stgmap"
 map "Ramp Balls" "maps/ramp_balls.stgmap"
