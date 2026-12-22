@@ -1,0 +1,11 @@
+package test_package;
+
+class Bar {
+  void call() {
+    ::logScreenInfo("Call call call.");
+  }
+}
+
+void run() {
+  ::logScreenInfo("Run run run.");
+}

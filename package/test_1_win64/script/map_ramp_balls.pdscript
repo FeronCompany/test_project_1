@@ -1,0 +1,12 @@
+# Ramp Balls 地图脚本
+
+void initMap() {
+}
+
+void gameStart() {
+  # 给坡顶的小球施加朝向目标 Cube 1 的冲量，测试物理运动与碰撞。
+  ApplyImpulse("Rolling Ball", "cube 1", 30000);
+}
+
+void destroy() {
+}

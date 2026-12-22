@@ -1,0 +1,15 @@
+cec_material 1
+name "Stone_2"
+blend 0
+shading 0
+two_sided 0
+classic 0
+node 100 output 460 100 "" 1 1 1 1 "" 1 0 0
+node 1 const_color 60 40 "" 0.55 0.53 0.5 1 "" 1 0 0
+node 2 const_float 60 110 "" 0 0 0 1 "" 1 0 0
+node 3 const_float 60 170 "" 0.85 0.85 0.85 1 "" 1 0 0
+node 4 const_float 60 230 "" 1 1 1 1 "" 1 0 0
+link 1 0 100 0
+link 2 0 100 1
+link 3 0 100 2
+link 4 0 100 3

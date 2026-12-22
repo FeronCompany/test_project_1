@@ -1,0 +1,17 @@
+cec_project 3
+name "test_1"
+active 0
+data "data"
+cpp_source "cpp_source"
+script "script"
+default_map "physics test map"
+runtime_module "build/test_1_runtime.dll"
+axis_mode z_up
+opened_tabs 2
+tab "main"
+tab "material:project:Material1"
+focused_tab "main"
+maps 3
+map "demo map" "maps/demo_map.stgmap"
+map "Ramp Balls" "maps/ramp_balls.stgmap"
+map "physics test map" "maps/physics_test_map.stgmap"

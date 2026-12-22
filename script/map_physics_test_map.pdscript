@@ -1,0 +1,25 @@
+package physics_test_map;
+
+void initMap() {
+}
+
+void gameStart() {
+  # 旧的 ApplyImpulse 调用暂时注释，改用 applyImpulseWithDirection 测试。
+  # ::applyImpulse("Sphere 2", "Cube 1", 200);
+  ::applyImpulseWithDirection("Sphere 2", { -0.015, -0.9999, 0 }, 200);
+  ::moveActorSimple("Actor 4", "100, 3, 0", 5, true);
+  ::setTimeout(lambda() {
+    ::logScreenInfo("Delay test");
+  }, 5);
+  ::setTimer(lambda() {
+    ::logScreenInfo("Hello loop");
+  }, 2);
+  ::postAsync("onAsyncTask");
+}
+
+void destroy() {
+}
+
+void onAsyncTask() {
+  ::logScreenInfo("Async task");
+}

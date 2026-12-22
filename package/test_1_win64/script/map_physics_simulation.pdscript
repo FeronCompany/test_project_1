@@ -1,0 +1,29 @@
+
+
+# 地图初始化函数，在游戏正式开始前执行
+void initMap() {
+  # TODO
+}
+
+# 地图初始化完毕后立即执行
+void gameStart() {
+  LOG_SCREEN_INFO("Hello Script");
+  MoveActorSimple("100, 3, -60", 5, true);
+  SetTimeout(lambda() {
+    LOG_SCREEN_INFO("Delay test");
+  }, 5);
+  SetTimer(lambda() {
+    LOG_SCREEN_INFO("Hello loop");
+  }, 2);
+  PostAsync("onAsyncTask");
+}
+
+void onAsyncTask() {
+  LOG_SCREEN_INFO("Async task");
+}
+
+# 地图析构时执行
+void destroy() {
+  # TODO
+}
+

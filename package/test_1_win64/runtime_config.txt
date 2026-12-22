@@ -1,0 +1,7 @@
+name "test_1"
+title "test_1 - physics test map"
+data "data"
+script "script"
+runtime_module "test_1_runtime.dll"
+map "maps/physics_test_map.stgmap"
+axis_mode "z_up"

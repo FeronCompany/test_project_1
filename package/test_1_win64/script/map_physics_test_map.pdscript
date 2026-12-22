@@ -1,0 +1,12 @@
+# physics test map 地图脚本
+
+void initMap() {
+}
+
+void gameStart() {
+  # 给小球施加朝向 Cube 1 的冲量，测试物理效果。
+  ApplyImpulse("Sphere 2", "Cube 1", 200);
+}
+
+void destroy() {
+}

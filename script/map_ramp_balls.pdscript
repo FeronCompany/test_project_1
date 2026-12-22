@@ -1,0 +1,13 @@
+package ramp_balls;
+
+void initMap() {
+}
+
+void gameStart() {
+  # 旧的 ApplyImpulse 调用暂时注释，改用 applyImpulseWithDirection 测试。
+  # ::applyImpulse("Rolling Ball", "cube 1", 30000);
+  ::applyImpulseWithDirection("Rolling Ball", { 0.8872, 0, -0.4611 }, 30000);
+}
+
+void destroy() {
+}
