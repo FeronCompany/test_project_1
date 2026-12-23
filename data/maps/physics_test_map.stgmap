@@ -1813,12 +1813,12 @@ static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 static_mesh 0 cube 3.17403197 0 0 0 0 0 1 1 1
 static_mesh 0 cube 1.35000968 1.3383317 0 0 0 0 1 1 1
 collider 0 box -1 auto 0 64 16 0 cube 3.17403197 1.5 0 0 0 0 3 3 3 1000 0.600000024 0.5 0.100000001 1 4294967295 0
-7 -72.4264984 1.125 -135.703232 0 0 0 1.5 1.5 1.5 0.850000024 0.850000024 0.879999995 "Actor 7" TestActor 4 0 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
+7 -72.504509 1.125 -135.643936 0 0 0 1.5 1.5 1.5 0.850000024 0.850000024 0.879999995 "Actor 7" TestActor 4 0 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
 static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 static_mesh 0 cube 3.17403197 0 0 0 0 0 1 1 1
 static_mesh 0 cube 1.29999995 1.3383317 0 0 0 0 1 1 1
 collider 0 box -1 auto 0 64 16 0 cube 3.17403197 1.5 0 0 0 0 3 3 3 1000 0.600000024 0.5 0.100000001 1 4294967295 0
-sun 1 -0.550744176 -0.720973909 -0.420568109 1 0.939999998 0.819999993 1.45000005 0.741666675 0.200892851 0.178571433 0.522321403
+sun 1 -0.550744176 -0.720973909 -0.420568109 1 0.939999998 0.819999993 2.75362325 0.741666675 0.200892851 0.178571433 0.522321403
 sky 1 1 0.550000012 0.550000012 0.550000012 1 0.980000019 0.939999998
 lights 0
 lighting 0 10000 6500 0.529999971 0 1 0 ""
@@ -1833,9 +1833,9 @@ surface 0 0 0.550000012 1 0 1 0 "" "" ""
 terrain_material "builtin:terrain" 0 0
 surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
 surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
-surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
-surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
-surface_material "project:Stone_2" 0 0
+surface_material "project:MatRust" 0 0
+surface_material "project:Material1" 0 0
+surface_material "project:MatRust" 0 0
 surface_material "project:Stone_2" 0 0
 surface_material "project:Material1" 0 0
 surface_material "project:Stone_2" 0 0

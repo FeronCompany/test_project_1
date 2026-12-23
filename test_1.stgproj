@@ -1,17 +1,25 @@
 cec_project 3
 name "test_1"
-active 0
+active 2
+focused_map "physics test map"
 data "data"
 cpp_source "cpp_source"
 script "script"
 default_map "physics test map"
 runtime_module "build/test_1_runtime.dll"
 axis_mode z_up
-opened_tabs 2
+view_show_regions 1
+view_show_contours 1
+view_show_light_gizmos 1
+view_show_colliders 0
+view_show_object_outlines 0
+opened_tabs 4
 tab "main"
 tab "material:project:Material1"
-focused_tab "material:project:Material1"
+tab "material:builtin:classic"
+tab "material:project:MatRust"
+focused_tab "main"
 maps 3
-map "demo map" "maps/demo_map.stgmap"
-map "Ramp Balls" "maps/ramp_balls.stgmap"
-map "physics test map" "maps/physics_test_map.stgmap"
+map "demo map" "maps/demo_map.stgmap" 0 20 0 305 -2.3499999 0.340000004
+map "Ramp Balls" "maps/ramp_balls.stgmap" 0 20 0 305 -2.3499999 0.340000004
+map "physics test map" "maps/physics_test_map.stgmap" -0.335960388 -14.1726227 -209.362152 120 -0.714486003 0.130389974

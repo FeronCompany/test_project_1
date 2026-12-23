@@ -5,10 +5,10 @@ shading 0
 two_sided 0
 classic 0
 node 100 output 460 100 "" 1 1 1 1 "" 1 0 0
-node 1 const_color 62 18 "" 1 1 1 1 "" 1 0 0
-node 2 const_float 60 110 "" 0.1 0.1 0.1 1 "" 1 0 0
-node 3 const_float 61 206 "" 0.2 0.2 0.2 1 "" 1 0 0
-node 4 const_float 62 293 "" 1 1 1 1 "" 1 0 0
+node 1 const_color 60 14 "" 1 1 1 1 "" 1 0 0
+node 2 const_float 60 110 "" 0 0 0 1 "" 1 0 0
+node 3 const_float 61 206 "" 0.8 0.8 0.8 1 "" 1 0 0
+node 4 const_float 61 302 "" 1 1 1 1 "" 1 0 0
 link 1 0 100 0
 link 3 0 100 2
 link 4 0 100 3
