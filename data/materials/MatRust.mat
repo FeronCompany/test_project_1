@@ -4,7 +4,7 @@ blend 0
 shading 0
 two_sided 0
 classic 0
-node 100 output 1385.6 220 "" 1 1 1 1 "" 1 0 0
+node 100 output 1385.6 220 "material_output" 1 1 1 1 "" 1 0 0
 node 1 world_position 190 40 "position" 1 1 1 1 "" 1 0 0
 node 32 multiply 190 1140 "uv_coord" 1 1 1 1 "" 1 0 0
 node 33 param_float 10 1140 "uv_scale" 8 8 8 1 "" 1 0 0
@@ -14,15 +14,15 @@ node 36 param_float 750 1220 "bump_strength" 0.012 0.012 0.012 1 "" 1 0 0
 node 37 bump_normal 1110 1140 "rust_bump" 0.012 0.012 0.012 1 "" 1 0 0
 node 2 fbm_noise 380 20 "rust_patch" 1.35 5 0.55 1 "" 1 0 0
 node 3 smoothstep 570 20 "rust_mask" 0.43 0.6 0 1 "" 1 0 0
-node 4 const_color 10 80 "" 0.11 0.12 0.14 1 "" 1 0 0
-node 5 const_color 10 150 "" 0.3 0.32 0.35 1 "" 1 0 0
+node 4 const_color 10 80 "metal_dark" 0.11 0.12 0.14 1 "" 1 0 0
+node 5 const_color 10 150 "metal_light" 0.3 0.32 0.35 1 "" 1 0 0
 node 6 value_noise 190 120 "metal_grain" 7 7 7 1 "" 1 0 0
 node 7 lerp 380 100 "metal_color" 1 1 1 1 "" 1 0 0
 node 8 fbm_noise 190 250 "rust_color_var" 3.2 3 0.55 4 "" 1 0 0
 node 9 smoothstep 380 250 "rust_tint_t" 0.4 0.72 0 1 "" 1 0 0
-node 10 const_color 10 340 "" 0.065 0.022 0.01 1 "" 1 0 0
-node 11 const_color 10 410 "" 0.25 0.07 0.018 1 "" 1 0 0
-node 12 const_color 10 480 "" 0.58 0.22 0.045 1 "" 1 0 0
+node 10 const_color 10 340 "rust_dark" 0.065 0.022 0.01 1 "" 1 0 0
+node 11 const_color 10 410 "rust_mid" 0.25 0.07 0.018 1 "" 1 0 0
+node 12 const_color 10 480 "rust_light" 0.58 0.22 0.045 1 "" 1 0 0
 node 13 lerp 570 275 "rust_mix1" 1 1 1 1 "" 1 0 0
 node 14 lerp 570 389 "rust_color" 1 1 1 1 "" 1 0 0
 node 15 worley_noise 190 430 "rust_pits" 14 14 14 1 "" 1 0 0
@@ -30,17 +30,17 @@ node 31 channel 380 430 "pit_edges" 1 1 1 1 "" 1 0 2
 node 16 smoothstep 570 505 "pit_falloff" 0.008 0.06 0 1 "" 1 0 0
 node 17 lerp 903.378 489 "rust_pitted" 1 1 1 1 "" 1 0 0
 node 18 lerp 930 220 "base_color" 1 1 1 1 "" 1 0 0
-node 19 const_float 10 620 "" 0.9 0.9 0.9 1 "" 1 0 0
-node 20 const_float 10 690 "" 0.02 0.02 0.02 1 "" 1 0 0
+node 19 const_float 10 620 "clean_metallic" 0.9 0.9 0.9 1 "" 1 0 0
+node 20 const_float 10 690 "rust_metallic" 0.02 0.02 0.02 1 "" 1 0 0
 node 21 lerp 750 650 "metallic" 1 1 1 1 "" 1 0 0
-node 22 const_float 10 760 "" 0.34 0.34 0.34 1 "" 1 0 0
-node 23 const_float 10 830 "" 0.82 0.82 0.82 1 "" 1 0 0
-node 24 const_float 10 900 "" 0.97 0.97 0.97 1 "" 1 0 0
+node 22 const_float 10 760 "clean_roughness" 0.34 0.34 0.34 1 "" 1 0 0
+node 23 const_float 10 830 "rust_roughness_base" 0.82 0.82 0.82 1 "" 1 0 0
+node 24 const_float 10 900 "rust_roughness_grain" 0.97 0.97 0.97 1 "" 1 0 0
 node 25 value_noise 328.353 557 "rough_grain" 22 22 22 1 "" 1 0 0
 node 26 lerp 380 800 "rust_rough" 1 1 1 1 "" 1 0 0
 node 27 lerp 930 760 "roughness" 1 1 1 1 "" 1 0 0
-node 28 const_float 10 980 "" 1 1 1 1 "" 1 0 0
-node 29 const_float 10 1050 "" 0.78 0.78 0.78 1 "" 1 0 0
+node 28 const_float 10 980 "clean_occlusion" 1 1 1 1 "" 1 0 0
+node 29 const_float 10 1050 "rust_occlusion" 0.78 0.78 0.78 1 "" 1 0 0
 node 30 lerp 750 950 "occlusion" 1 1 1 1 "" 1 0 0
 link 1 0 32 0
 link 33 0 32 1

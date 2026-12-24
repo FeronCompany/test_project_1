@@ -1,0 +1,5 @@
+cec_material_instance 1
+name "Wood_Real_high_Density"
+base "project:Wood_Real"
+param "ring_density" 24 24 24 1
+param "ring_warp" 15 15 15 1

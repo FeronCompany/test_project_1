@@ -1,0 +1,6 @@
+cec_material_instance 1
+name "MatRelief_Inst_Beauty"
+base "project:MatRelief"
+texture "color_map" "data/textures/beauty.pdtexture"
+texture "height_map" "data/textures/beauty.pdtexture#roughness"
+texture "normal_map" "data/textures/beauty.pdtexture#normal"

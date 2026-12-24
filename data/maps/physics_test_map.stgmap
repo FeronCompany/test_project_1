@@ -1801,7 +1801,7 @@ cells 16384
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
-actors 4
+actors 6
 1 -11.5900002 3 -42.4099998 0 0 0 6 6 6 0.819999993 0.800000012 0.779999971 "Cube 1" base_geometry 2 1 dynamic 1 15 0 0.0500000007 0 0 0 0 0 0 0
 static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 collider 0 box -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 0.0694444478 0.600000024 0.5 0.100000001 1 4294967295 0
@@ -1818,10 +1818,20 @@ static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 static_mesh 0 cube 3.17403197 0 0 0 0 0 1 1 1
 static_mesh 0 cube 1.29999995 1.3383317 0 0 0 0 1 1 1
 collider 0 box -1 auto 0 64 16 0 cube 3.17403197 1.5 0 0 0 0 3 3 3 1000 0.600000024 0.5 0.100000001 1 4294967295 0
+8 -54.8765602 2.99999809 -133.582367 0 0 0 6 6 6 0.819999993 0.800000012 0.779999971 "Cube 8" base_geometry 2 1 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
+static_mesh -1 cube 0 0 0 0 0 0 1 1 1
+collider 0 box -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 1000 0.600000024 0.5 0.100000001 1 4294967295 0
+9 -13.7971478 4.8305254 -119.595726 1.57079637 -3.14159274 0 6 6 6 0.819999993 0.800000012 0.779999971 "Plane 9" base_geometry 2 1 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
+static_mesh -1 plane 0 0 0 0 0 0 1 1 1
+collider 0 box -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 1000 0.600000024 0.5 0.100000001 1 4294967295 0
 sun 1 -0.550744176 -0.720973909 -0.420568109 1 0.939999998 0.819999993 2.75362325 0.741666675 0.200892851 0.178571433 0.522321403
 sky 1 1 0.550000012 0.550000012 0.550000012 1 0.980000019 0.939999998
-lights 0
+lights 1
+point -14.4242926 7.6329608 -130.702484 0 -1 0 1 0.720000029 0.419999987 2 40 30 2 "Light 1" 1 1
 lighting 0 10000 6500 0.529999971 0 1 0 ""
+emitter 0 160 6500 0.0799999982 20
+surface 0 0 0.550000012 1 0 1 0 "" "" ""
+surface 0 0 0.550000012 1 0 1 0 "" "" ""
 surface 0 0 0.550000012 1 0 1 0 "" "" ""
 surface 0 0 0.550000012 1 0 1 0 "" "" ""
 surface 0 0 0.550000012 1 0 1 0 "" "" ""
@@ -1836,7 +1846,9 @@ surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
 surface_material "project:MatRust" 0 0
 surface_material "project:Material1" 0 0
 surface_material "project:MatRust" 0 0
+surface_material "project:Wood_Real" 0 0
+surface_material "instance:Wood_Real_high_Density" 0 0
 surface_material "project:Stone_2" 0 0
-surface_material "project:Material1" 0 0
-surface_material "project:Stone_2" 0 0
+surface_material "project:MatSandWithPicture" 0 0
+surface_material "instance:MatRelief_Inst_Beauty" 0 0
 probes 0

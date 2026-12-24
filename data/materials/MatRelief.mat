@@ -1,0 +1,103 @@
+cec_material 1
+name "MatRelief"
+blend 0
+shading 0
+two_sided 0
+classic 0
+node 100 output 2140 300 "material_output" 1 1 1 1 "" 1 0 0
+node 1 param_float 10 20 "uv_scale" 1 1 1 1 "" 1 0 0
+node 2 param_float 10 90 "relief_strength" 0.12 0.12 0.12 1 "" 1 0 0
+node 3 param_float 10 160 "height_map_mix" 1 1 1 1 "" 1 0 0
+node 4 param_float 10 230 "normal_map_mix" 1 1 1 1 "" 1 0 0
+node 5 param_float 10 300 "metallic" 0 0 0 1 "" 1 0 0
+node 6 param_float 10 370 "roughness_min" 0.28 0.28 0.28 1 "" 1 0 0
+node 7 param_float 10 440 "roughness_max" 0.85 0.85 0.85 1 "" 1 0 0
+node 8 param_float 10 510 "occlusion_strength" 0.5 0.5 0.5 1 "" 1 0 0
+node 9 param_color 10 580 "tint" 1 1 1 1 "" 1 0 0
+node 20 texture_sample 10 680 "color_map" 1 1 1 1 "data/textures/mud.pdtexture" 1 0 0
+node 21 texture_sample 10 820 "height_map" 1 1 1 1 "" 0 0 0
+node 22 texture_sample 10 960 "normal_map" 1 1 1 1 "" 0 1 0
+node 30 texcoord 200 40 "uv" 1 1 1 1 "" 1 0 0
+node 31 uv_transform 400 40 "relief_uv" 1 0 0 0 "" 1 0 0
+node 32 multiply 760 20 "base_color" 1 1 1 1 "" 1 0 0
+node 40 channel 620 160 "color_r" 1 1 1 1 "" 1 0 0
+node 41 channel 620 220 "color_g" 1 1 1 1 "" 1 0 1
+node 42 channel 620 280 "color_b" 1 1 1 1 "" 1 0 2
+node 43 const_float 620 340 "luma_r" 0.299 0.299 0.299 1 "" 1 0 0
+node 44 const_float 620 400 "luma_g" 0.587 0.587 0.587 1 "" 1 0 0
+node 45 const_float 620 460 "luma_b" 0.114 0.114 0.114 1 "" 1 0 0
+node 46 multiply 800 160 "luma_rw" 1 1 1 1 "" 1 0 0
+node 47 multiply 800 230 "luma_gw" 1 1 1 1 "" 1 0 0
+node 48 multiply 800 300 "luma_bw" 1 1 1 1 "" 1 0 0
+node 49 add 960 190 "luma_rg" 1 1 1 1 "" 1 0 0
+node 50 add 1100 210 "color_luma" 1 1 1 1 "" 1 0 0
+node 51 channel 640 540 "height_tex_luma" 1 1 1 1 "" 1 0 0
+node 53 subtract 1080 620 "height_offset" 1 1 1 1 "" 1 0 0
+node 54 multiply 1240 620 "height_weighted" 1 1 1 1 "" 1 0 0
+node 55 add 1400 460 "height_value" 1 1 1 1 "" 1 0 0
+node 60 bump_normal 1560 360 "relief_normal" 0.12 0.12 0.12 1 "" 1 0 0
+node 63 const_color 1460 640 "normal_xy_mask" 1 1 0 0 "" 1 0 0
+node 64 multiply 1620 620 "bump_xy" 1 1 1 1 "" 1 0 0
+node 65 multiply 1620 700 "normal_map_xy" 1 1 1 1 "" 1 0 0
+node 66 multiply 1780 700 "normal_map_scaled" 1 1 1 1 "" 1 0 0
+node 67 add 1780 560 "normal_xy_sum" 1 1 1 1 "" 1 0 0
+node 68 const_color 1780 800 "normal_z_axis" 0 0 1 0 "" 1 0 0
+node 61 add 1940 560 "final_normal" 1 1 1 1 "" 1 0 0
+node 70 const_float 1100 760 "one" 1 1 1 1 "" 1 0 0
+node 71 subtract 1280 760 "inverse_luma" 1 1 1 1 "" 1 0 0
+node 72 lerp 1540 740 "roughness" 1 1 1 1 "" 1 0 0
+node 80 multiply 1540 840 "relief_occlusion" 1 1 1 1 "" 1 0 0
+node 81 subtract 1780 840 "occlusion" 1 1 1 1 "" 1 0 0
+link 1 0 31 1
+link 2 0 60 1
+link 3 0 54 1
+link 4 0 66 1
+link 5 0 100 1
+link 6 0 72 0
+link 7 0 72 1
+link 8 0 80 1
+link 9 0 32 1
+link 20 0 32 0
+link 20 0 40 0
+link 20 0 41 0
+link 20 0 42 0
+link 21 0 51 0
+link 22 0 65 0
+link 30 0 31 0
+link 31 0 20 0
+link 31 0 21 0
+link 31 0 22 0
+link 32 0 100 0
+link 40 0 46 0
+link 41 0 47 0
+link 42 0 48 0
+link 43 0 46 1
+link 44 0 47 1
+link 45 0 48 1
+link 46 0 49 0
+link 47 0 49 1
+link 48 0 50 1
+link 49 0 50 0
+link 50 0 55 0
+link 50 0 71 1
+link 51 0 53 0
+link 53 0 54 0
+link 54 0 55 1
+link 55 0 60 0
+link 60 0 64 0
+link 63 0 64 1
+link 63 0 65 1
+link 65 0 66 0
+link 64 0 67 0
+link 66 0 67 1
+link 67 0 61 0
+link 68 0 61 1
+link 70 0 53 1
+link 70 0 71 0
+link 70 0 81 0
+link 71 0 72 2
+link 71 0 80 0
+link 72 0 100 2
+link 80 0 81 1
+link 81 0 100 3
+link 61 0 100 5

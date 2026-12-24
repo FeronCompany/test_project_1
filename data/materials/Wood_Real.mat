@@ -4,39 +4,41 @@ blend 0
 shading 0
 two_sided 0
 classic 0
-node 100 output 1320 220 "" 1 1 1 1 "" 1 0 0
+node 100 output 1639.91 220 "material_output" 1 1 1 1 "" 1 0 0
 node 40 param_float 10 20 "ring_density" 14 14 14 1 "" 1 0 0
 node 41 param_float 10 90 "uv_scale" 1 1 1 1 "" 1 0 0
 node 42 param_float 10 160 "uv_offset_x" 0 0 0 1 "" 1 0 0
 node 43 param_float 10 230 "uv_offset_y" 0 0 0 1 "" 1 0 0
-node 44 param_float 10 300 "bump_strength" 0.0015 0.0015 0.0015 1 "" 1 0 0
-node 1 texcoord 220 20 "uv" 1 1 1 1 "" 1 0 0
-node 2 uv_transform 420 20 "uv_transform" 1 0 0 0 "" 1 0 0
-node 3 wood_rings 640 20 "wood_rings" 14 14 14 1 "" 1 0 0
-node 4 channel 860 20 "ring_mask" 1 1 1 1 "" 1 0 0
-node 5 channel 860 90 "grain_fiber" 1 1 1 1 "" 1 0 1
-node 10 const_color 220 360 "" 0.5 0.3 0.13 1 "" 1 0 0
-node 11 const_color 220 430 "" 0.16 0.065 0.022 1 "" 1 0 0
-node 12 const_color 220 500 "" 0.21 0.09 0.032 1 "" 1 0 0
-node 13 const_float 220 570 "" 0.55 0.55 0.55 1 "" 1 0 0
-node 15 const_float 220 640 "" 0.72 0.72 0.72 1 "" 1 0 0
-node 16 const_float 220 710 "" 0.58 0.58 0.58 1 "" 1 0 0
-node 18 const_float 220 780 "" 1 1 1 1 "" 1 0 0
-node 19 const_float 220 850 "" 0.86 0.86 0.86 1 "" 1 0 0
-node 21 const_float 220 920 "" 0 0 0 1 "" 1 0 0
-node 7 lerp 860 180 "ring_color" 1 1 1 1 "" 1 0 0
-node 8 multiply 860 300 "grain_strength" 1 1 1 1 "" 1 0 0
-node 9 lerp 1060 180 "base_color" 1 1 1 1 "" 1 0 0
-node 17 lerp 1060 300 "roughness" 1 1 1 1 "" 1 0 0
-node 20 lerp 1060 420 "occlusion" 1 1 1 1 "" 1 0 0
-node 24 add 860 480 "wood_height" 1 1 1 1 "" 1 0 0
-node 23 bump_normal 1060 540 "wood_bump" 0.0015 0.0015 0.0015 1 "" 1 0 0
+node 44 param_float 10 300 "bump_strength" 0 0 0 1 "" 1 0 0
+node 45 param_float 10 370 "ring_warp" 10 10 10 1 "" 1 0 0
+node 1 texcoord 9.99999 -86.6868 "uv" 1 1 1 1 "" 1 0 0
+node 2 uv_transform 420 20 "uv_adjust" 1 0 0 0 "" 1 0 0
+node 3 wood_rings 640 20 "annual_rings" 14 14 14 1 "" 1 0 0
+node 4 channel 930.439 20 "ring_mask" 1 1 1 1 "" 1 0 0
+node 5 channel 930.439 90 "grain_fiber" 1 1 1 1 "" 1 0 1
+node 10 const_color 220 360 "wood_light" 0.5 0.3 0.13 1 "" 1 0 0
+node 11 const_color 220 430 "wood_latewood_dark" 0.16 0.065 0.022 1 "" 1 0 0
+node 12 const_color 220 500 "wood_fiber_dark" 0.21 0.09 0.032 1 "" 1 0 0
+node 13 const_float 220 570 "fiber_strength" 0.55 0.55 0.55 1 "" 1 0 0
+node 15 const_float 220 640 "roughness_earlywood" 0.72 0.72 0.72 1 "" 1 0 0
+node 16 const_float 220 710 "roughness_latewood" 0.58 0.58 0.58 1 "" 1 0 0
+node 18 const_float 220 780 "occlusion_base" 1 1 1 1 "" 1 0 0
+node 19 const_float 220 850 "occlusion_ring" 0.86 0.86 0.86 1 "" 1 0 0
+node 21 const_float 220 920 "metallic" 0 0 0 1 "" 1 0 0
+node 7 lerp 930.439 180 "ring_color" 1 1 1 1 "" 1 0 0
+node 8 multiply 930.439 300 "grain_strength" 1 1 1 1 "" 1 0 0
+node 9 lerp 1379.91 180 "base_color" 1 1 1 1 "" 1 0 0
+node 17 lerp 1379.91 300 "roughness" 1 1 1 1 "" 1 0 0
+node 20 lerp 1379.91 420 "occlusion" 1 1 1 1 "" 1 0 0
+node 24 add 930.439 480 "wood_height" 1 1 1 1 "" 1 0 0
+node 23 bump_normal 1379.91 540 "wood_bump" 0.0015 0.0015 0.0015 1 "" 1 0 0
 link 1 0 2 0
 link 41 0 2 1
 link 42 0 2 2
 link 43 0 2 3
 link 2 0 3 0
 link 40 0 3 1
+link 45 0 3 2
 link 3 0 4 0
 link 3 0 5 0
 link 10 0 7 0
