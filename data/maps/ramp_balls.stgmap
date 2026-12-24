@@ -1,4 +1,4 @@
-cec_scene 16
+cec_scene 17
 grid 128 128 4
 heights 16641
 0 0 0 0 0 0 0 0 0 0 0 0
@@ -1819,10 +1819,10 @@ static_mesh -1 cube 0 0 0 0 0 0 1 1 1
 collider 0 box -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 1000 0.550000012 0.449999988 0.0500000007 1 4294967295 0
 6 -16.5969219 6.60994816 0 0 0 0 1.60000002 1.60000002 1.60000002 0.860000014 0.449999988 0.340000004 "Rolling Ball" base_geometry 2 1 dynamic 0 0 0.100000001 0.200000003 0 0 0 0 0 0 0
 static_mesh -1 sphere 0 0 0 0 0 0 1 1 1
-collider 0 sphere -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 1000 0.5 0.400000006 0.5 1 4294967295 0
+collider 0 box -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 1000 0.5 0.400000006 0.5 1 4294967295 0
 7 -3.5999999 0.899999976 0 0 0 0 1.79999995 1.79999995 1.79999995 0.360000014 0.550000012 0.860000014 "Heavy Ball" base_geometry 2 1 dynamic 0 0 0.100000001 0.200000003 0 0 0 0 0 0 0
 static_mesh -1 sphere 0 0 0 0 0 0 1 1 1
-collider 0 sphere -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 1400 0.5 0.400000006 0.5 1 4294967295 0
+collider 0 box -1 auto 0 64 16 0 cube 0 0 0 0 0 0 1 1 1 1400 0.5 0.400000006 0.5 1 4294967295 0
 8 1.86713028 3 -16.7918777 0 0 0 6 6 6 0.25 0.800000012 0.899999976 "CollisionVolume 8" collision_volume 1 1 static 0 0 0 0.0500000007 0 0 0 0 0 0 0
 collider -1 box -1 auto 0 64 16 1 cube 0 0 0 0 0 0 1 1 1 1000 0.600000024 0.5 0.100000001 1 4294967295 0
 9 -5.80000019 1 0 0 0 0 2 2 2 0.949999988 0.349999994 0.25 "Cube 1" base_geometry 2 1 dynamic 0 0 0 0.0500000007 0 0 0 0 0 0 0
@@ -1840,4 +1840,13 @@ surface 0 0 0.550000012 1 0 1 0 "" "" ""
 surface 0 0 0.550000012 1 0 1 0 "" "" ""
 surface 0 0 0.550000012 1 0 1 0 "" "" ""
 surface 0 0 0.550000012 1 0 1 0 "" "" ""
+terrain_material "builtin:terrain" 0 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
+surface_material "builtin:classic" 1 "cutoff" 0 0 0 1 0
 probes 0

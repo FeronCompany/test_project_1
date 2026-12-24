@@ -1,0 +1,64 @@
+cec_material 1
+name "Wood_Real"
+blend 0
+shading 0
+two_sided 0
+classic 0
+node 100 output 1320 220 "" 1 1 1 1 "" 1 0 0
+node 40 param_float 10 20 "ring_density" 14 14 14 1 "" 1 0 0
+node 41 param_float 10 90 "uv_scale" 1 1 1 1 "" 1 0 0
+node 42 param_float 10 160 "uv_offset_x" 0 0 0 1 "" 1 0 0
+node 43 param_float 10 230 "uv_offset_y" 0 0 0 1 "" 1 0 0
+node 44 param_float 10 300 "bump_strength" 0.0015 0.0015 0.0015 1 "" 1 0 0
+node 1 texcoord 220 20 "uv" 1 1 1 1 "" 1 0 0
+node 2 uv_transform 420 20 "uv_transform" 1 0 0 0 "" 1 0 0
+node 3 wood_rings 640 20 "wood_rings" 14 14 14 1 "" 1 0 0
+node 4 channel 860 20 "ring_mask" 1 1 1 1 "" 1 0 0
+node 5 channel 860 90 "grain_fiber" 1 1 1 1 "" 1 0 1
+node 10 const_color 220 360 "" 0.5 0.3 0.13 1 "" 1 0 0
+node 11 const_color 220 430 "" 0.16 0.065 0.022 1 "" 1 0 0
+node 12 const_color 220 500 "" 0.21 0.09 0.032 1 "" 1 0 0
+node 13 const_float 220 570 "" 0.55 0.55 0.55 1 "" 1 0 0
+node 15 const_float 220 640 "" 0.72 0.72 0.72 1 "" 1 0 0
+node 16 const_float 220 710 "" 0.58 0.58 0.58 1 "" 1 0 0
+node 18 const_float 220 780 "" 1 1 1 1 "" 1 0 0
+node 19 const_float 220 850 "" 0.86 0.86 0.86 1 "" 1 0 0
+node 21 const_float 220 920 "" 0 0 0 1 "" 1 0 0
+node 7 lerp 860 180 "ring_color" 1 1 1 1 "" 1 0 0
+node 8 multiply 860 300 "grain_strength" 1 1 1 1 "" 1 0 0
+node 9 lerp 1060 180 "base_color" 1 1 1 1 "" 1 0 0
+node 17 lerp 1060 300 "roughness" 1 1 1 1 "" 1 0 0
+node 20 lerp 1060 420 "occlusion" 1 1 1 1 "" 1 0 0
+node 24 add 860 480 "wood_height" 1 1 1 1 "" 1 0 0
+node 23 bump_normal 1060 540 "wood_bump" 0.0015 0.0015 0.0015 1 "" 1 0 0
+link 1 0 2 0
+link 41 0 2 1
+link 42 0 2 2
+link 43 0 2 3
+link 2 0 3 0
+link 40 0 3 1
+link 3 0 4 0
+link 3 0 5 0
+link 10 0 7 0
+link 11 0 7 1
+link 4 0 7 2
+link 5 0 8 0
+link 13 0 8 1
+link 7 0 9 0
+link 12 0 9 1
+link 8 0 9 2
+link 15 0 17 0
+link 16 0 17 1
+link 4 0 17 2
+link 18 0 20 0
+link 19 0 20 1
+link 4 0 20 2
+link 4 0 24 0
+link 5 0 24 1
+link 24 0 23 0
+link 44 0 23 1
+link 9 0 100 0
+link 21 0 100 1
+link 17 0 100 2
+link 20 0 100 3
+link 23 0 100 5
