@@ -1851,4 +1851,5 @@ surface_material "instance:Wood_Real_high_Density" 0 0
 surface_material "project:Stone_2" 0 0
 surface_material "project:MatSandWithPicture" 0 0
 surface_material "instance:MatRelief_Inst_Beauty" 0 0
+terrain_materials 4 1 "builtin:terrain" 0 0 "" 0 0 "" 0 0 "" 0 0 splat16 0 names ""
 probes 0

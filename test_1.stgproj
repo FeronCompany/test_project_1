@@ -1,7 +1,7 @@
 cec_project 3
 name "test_1"
-active 2
-focused_map "physics test map"
+active 3
+focused_map "terrain test"
 data "data"
 cpp_source "cpp_source"
 script "script"
@@ -13,15 +13,11 @@ view_show_contours 1
 view_show_light_gizmos 1
 view_show_colliders 0
 view_show_object_outlines 0
-opened_tabs 6
+opened_tabs 1
 tab "main"
-tab "material:project:MatSandWithPicture"
-tab "texture:data/textures/mud.pdtexture"
-tab "texture:data/textures/beauty.pdtexture"
-tab "material:project:MatRelief"
-tab "material:instance:MatRelief_Inst_Beauty"
 focused_tab "main"
-maps 3
+maps 4
 map "demo map" "maps/demo_map.stgmap" -55.6000061 18.5857925 43.2894135 305 -2.59588957 0.344922602
 map "Ramp Balls" "maps/ramp_balls.stgmap" 86.1639252 -109.829071 230.885406 305 -2.75774217 0.429623306
-map "physics test map" "maps/physics_test_map.stgmap" -35.0013695 -14.7085686 -212.879211 120 -0.318210244 0.219980076
+map "physics test map" "maps/physics_test_map.stgmap" 0 4 0 120 -2.4000001 0.620000005
+map "terrain test" "maps/terrain_test.stgmap" -26.0874329 12.2169495 -93.9820709 120 -2.29153228 0.385052294
